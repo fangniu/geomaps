@@ -1,0 +1,2791 @@
+[
+ {
+  "keys": [
+   "AD",
+   "AND",
+   "安道尔",
+   "安道爾"
+  ],
+  "latitude": 42.546245,
+  "longitude": 1.601554,
+  "name": "Andorra"
+ },
+ {
+  "keys": [
+   "AE",
+   "ARE",
+   "阿联酋",
+   "阿聯",
+   "阿聯酋"
+  ],
+  "latitude": 23.424076,
+  "longitude": 53.847818,
+  "name": "United Arab Emirates"
+ },
+ {
+  "keys": [
+   "AF",
+   "AFG",
+   "阿富汗"
+  ],
+  "latitude": 33.93911,
+  "longitude": 67.709953,
+  "name": "Afghanistan"
+ },
+ {
+  "keys": [
+   "AG",
+   "ATG",
+   "安提瓜和巴布达",
+   "安提瓜和巴布達"
+  ],
+  "latitude": 17.060816,
+  "longitude": -61.796428,
+  "name": "Antigua and Barbuda"
+ },
+ {
+  "keys": [
+   "AI",
+   "AIA",
+   "安圭拉",
+   "英屬安圭拉",
+   "安圭拉島"
+  ],
+  "latitude": 18.220554,
+  "longitude": -63.068615,
+  "name": "Anguilla"
+ },
+ {
+  "keys": [
+   "AL",
+   "ALB",
+   "阿尔巴尼亚",
+   "阿爾巴尼亞"
+  ],
+  "latitude": 41.153332,
+  "longitude": 20.168331,
+  "name": "Albania"
+ },
+ {
+  "keys": [
+   "AM",
+   "ARM",
+   "亚美尼亚",
+   "亞美尼亞"
+  ],
+  "latitude": 40.069099,
+  "longitude": 45.038189,
+  "name": "Armenia"
+ },
+ {
+  "keys": [
+   "AN",
+   "ANT"
+  ],
+  "latitude": 12.226079,
+  "longitude": -69.060087,
+  "name": "Netherlands Antilles"
+ },
+ {
+  "keys": [
+   "AO",
+   "AGO",
+   "安哥拉"
+  ],
+  "latitude": -11.202692,
+  "longitude": 17.873887,
+  "name": "Angola"
+ },
+ {
+  "keys": [
+   "AQ",
+   "ATA",
+   "南极洲",
+   "南極洲"
+  ],
+  "latitude": -75.250973,
+  "longitude": -0.071389,
+  "name": "Antarctica"
+ },
+ {
+  "keys": [
+   "AR",
+   "ARG",
+   "阿根廷"
+  ],
+  "latitude": -38.416097,
+  "longitude": -63.616672,
+  "name": "Argentina"
+ },
+ {
+  "keys": [
+   "AS",
+   "ASM",
+   "美属萨摩亚",
+   "美屬薩摩亞"
+  ],
+  "latitude": -14.270972,
+  "longitude": -170.132217,
+  "name": "American Samoa"
+ },
+ {
+  "keys": [
+   "AT",
+   "AUT",
+   "奥地利",
+   "奧地利"
+  ],
+  "latitude": 47.516231,
+  "longitude": 14.550072,
+  "name": "Austria"
+ },
+ {
+  "keys": [
+   "AU",
+   "AUS",
+   "澳大利亚",
+   "澳洲"
+  ],
+  "latitude": -25.274398,
+  "longitude": 133.775136,
+  "name": "Australia"
+ },
+ {
+  "keys": [
+   "AW",
+   "ABW",
+   "阿鲁巴",
+   "阿魯巴"
+  ],
+  "latitude": 12.52111,
+  "longitude": -69.968338,
+  "name": "Aruba"
+ },
+ {
+  "keys": [
+   "AX",
+   "ALA",
+   "奥兰群岛",
+   "奧蘭群島",
+   "亞蘭群島"
+  ],
+  "latitude": 60.3385485,
+  "longitude": 20.2712585,
+  "name": "Åland"
+ },
+ {
+  "keys": [
+   "AZ",
+   "AZE",
+   "阿塞拜疆",
+   "亞塞拜然"
+  ],
+  "latitude": 40.143105,
+  "longitude": 47.576927,
+  "name": "Azerbaijan"
+ },
+ {
+  "keys": [
+   "BA",
+   "BIH",
+   "波黑",
+   "波赫"
+  ],
+  "latitude": 43.915886,
+  "longitude": 17.679076,
+  "name": "Bosnia and Herzegovina"
+ },
+ {
+  "keys": [
+   "BB",
+   "BRB",
+   "巴巴多斯",
+   "巴貝多"
+  ],
+  "latitude": 13.193887,
+  "longitude": -59.543198,
+  "name": "Barbados"
+ },
+ {
+  "keys": [
+   "BD",
+   "BGD",
+   "孟加拉国",
+   "孟加拉"
+  ],
+  "latitude": 23.684994,
+  "longitude": 90.356331,
+  "name": "Bangladesh"
+ },
+ {
+  "keys": [
+   "BE",
+   "BEL",
+   "比利时",
+   "比利時"
+  ],
+  "latitude": 50.503887,
+  "longitude": 4.469936,
+  "name": "Belgium"
+ },
+ {
+  "keys": [
+   "BF",
+   "BFA",
+   "布基纳法索",
+   "布吉納法索",
+   "布基納法索"
+  ],
+  "latitude": 12.238333,
+  "longitude": -1.561593,
+  "name": "Burkina Faso"
+ },
+ {
+  "keys": [
+   "BG",
+   "BGR",
+   "保加利亚",
+   "保加利亞"
+  ],
+  "latitude": 42.733883,
+  "longitude": 25.48583,
+  "name": "Bulgaria"
+ },
+ {
+  "keys": [
+   "BH",
+   "BHR",
+   "巴林"
+  ],
+  "latitude": 25.930414,
+  "longitude": 50.637772,
+  "name": "Bahrain"
+ },
+ {
+  "keys": [
+   "BI",
+   "BDI",
+   "布隆迪",
+   "蒲隆地"
+  ],
+  "latitude": -3.373056,
+  "longitude": 29.918886,
+  "name": "Burundi"
+ },
+ {
+  "keys": [
+   "BJ",
+   "BEN",
+   "贝宁",
+   "貝南",
+   "貝寧"
+  ],
+  "latitude": 9.30769,
+  "longitude": 2.315834,
+  "name": "Benin"
+ },
+ {
+  "keys": [
+   "BL",
+   "BLM",
+   "圣巴泰勒米岛",
+   "聖巴瑟米",
+   "聖巴托洛繆島"
+  ],
+  "latitude": 17.9,
+  "longitude": -62.833333,
+  "name": "Saint-Barthélemy"
+ },
+ {
+  "keys": [
+   "BM",
+   "BMU",
+   "百慕大",
+   "百慕達"
+  ],
+  "latitude": 32.321384,
+  "longitude": -64.75737,
+  "name": "Bermuda"
+ },
+ {
+  "keys": [
+   "BN",
+   "BRN",
+   "文莱",
+   "汶萊"
+  ],
+  "latitude": 4.535277,
+  "longitude": 114.727669,
+  "name": "Brunei"
+ },
+ {
+  "keys": [
+   "BO",
+   "BOL",
+   "玻利维亚",
+   "玻利維亞"
+  ],
+  "latitude": -16.290154,
+  "longitude": -63.588653,
+  "name": "Bolivia"
+ },
+ {
+  "keys": [
+   "BQ",
+   "BES",
+   "荷兰加勒比区",
+   "荷蘭加勒比區"
+  ],
+  "latitude": 12.1783611,
+  "longitude": -68.2385339,
+  "name": "Bonaire, Sint Eustatius, and Saba"
+ },
+ {
+  "keys": [
+   "BR",
+   "BRA",
+   "巴西"
+  ],
+  "latitude": -14.235004,
+  "longitude": -51.92528,
+  "name": "Brazil"
+ },
+ {
+  "keys": [
+   "BS",
+   "BHS",
+   "巴哈马",
+   "巴哈馬"
+  ],
+  "latitude": 25.03428,
+  "longitude": -77.39628,
+  "name": "Bahamas"
+ },
+ {
+  "keys": [
+   "BT",
+   "BTN",
+   "不丹"
+  ],
+  "latitude": 27.514162,
+  "longitude": 90.433601,
+  "name": "Bhutan"
+ },
+ {
+  "keys": [
+   "BV",
+   "BVT",
+   "布韦岛",
+   "布威島",
+   "鮑威特島"
+  ],
+  "latitude": -54.423199,
+  "longitude": 3.413194,
+  "name": "Bouvet Island"
+ },
+ {
+  "keys": [
+   "BW",
+   "BWA",
+   "博茨瓦纳",
+   "波札那",
+   "博茨瓦納"
+  ],
+  "latitude": -22.328474,
+  "longitude": 24.684866,
+  "name": "Botswana"
+ },
+ {
+  "keys": [
+   "BY",
+   "BLR",
+   "白俄罗斯",
+   "白俄羅斯"
+  ],
+  "latitude": 53.709807,
+  "longitude": 27.953389,
+  "name": "Belarus"
+ },
+ {
+  "keys": [
+   "BZ",
+   "BLZ",
+   "伯利兹",
+   "貝里斯",
+   "伯利茲"
+  ],
+  "latitude": 17.189877,
+  "longitude": -88.49765,
+  "name": "Belize"
+ },
+ {
+  "keys": [
+   "CA",
+   "CAN",
+   "加拿大"
+  ],
+  "latitude": 56.130366,
+  "longitude": -106.346771,
+  "name": "Canada"
+ },
+ {
+  "keys": [
+   "CC",
+   "CCK",
+   "科科斯群岛",
+   "可可斯群島",
+   "科科斯群島"
+  ],
+  "latitude": -12.164165,
+  "longitude": 96.870956,
+  "name": "Cocos [Keeling] Islands"
+ },
+ {
+  "keys": [
+   "CD",
+   "COD",
+   "刚果（金）",
+   "民主剛果"
+  ],
+  "latitude": -4.038333,
+  "longitude": 21.758664,
+  "name": "Congo [DRC]"
+ },
+ {
+  "keys": [
+   "CF",
+   "CAF",
+   "中非"
+  ],
+  "latitude": 6.611111,
+  "longitude": 20.939444,
+  "name": "Central African Republic"
+ },
+ {
+  "keys": [
+   "CG",
+   "COG",
+   "刚果（布）",
+   "剛果"
+  ],
+  "latitude": -0.228021,
+  "longitude": 15.827659,
+  "name": "Congo [Republic]"
+ },
+ {
+  "keys": [
+   "CH",
+   "CHE",
+   "瑞士"
+  ],
+  "latitude": 46.818188,
+  "longitude": 8.227512,
+  "name": "Switzerland"
+ },
+ {
+  "keys": [
+   "CI",
+   "CIV",
+   "科特迪瓦",
+   "象牙海岸"
+  ],
+  "latitude": 7.539989,
+  "longitude": -5.54708,
+  "name": "Côte d'Ivoire"
+ },
+ {
+  "keys": [
+   "CK",
+   "COK",
+   "库克群岛",
+   "庫克群島"
+  ],
+  "latitude": -21.236736,
+  "longitude": -159.777671,
+  "name": "Cook Islands"
+ },
+ {
+  "keys": [
+   "CL",
+   "CHL",
+   "智利"
+  ],
+  "latitude": -35.675147,
+  "longitude": -71.542969,
+  "name": "Chile"
+ },
+ {
+  "keys": [
+   "CM",
+   "CMR",
+   "喀麦隆",
+   "喀麥隆"
+  ],
+  "latitude": 7.369722,
+  "longitude": 12.354722,
+  "name": "Cameroon"
+ },
+ {
+  "keys": [
+   "CN",
+   "CHN",
+   "中国",
+   "內地",
+   "中國",
+   "大陸"
+  ],
+  "latitude": 35.86166,
+  "longitude": 104.195397,
+  "name": "China"
+ },
+ {
+  "keys": [
+   "CO",
+   "COL",
+   "哥伦比亚",
+   "哥倫比亞"
+  ],
+  "latitude": 4.570868,
+  "longitude": -74.297333,
+  "name": "Colombia"
+ },
+ {
+  "keys": [
+   "CR",
+   "CRI",
+   "哥斯达黎加",
+   "哥斯大黎加",
+   "哥斯達黎加"
+  ],
+  "latitude": 9.748917,
+  "longitude": -83.753428,
+  "name": "Costa Rica"
+ },
+ {
+  "keys": [
+   "CU",
+   "CUB",
+   "古巴"
+  ],
+  "latitude": 21.521757,
+  "longitude": -77.781167,
+  "name": "Cuba"
+ },
+ {
+  "keys": [
+   "CV",
+   "CPV",
+   "佛得角",
+   "維德角"
+  ],
+  "latitude": 16.002082,
+  "longitude": -24.013197,
+  "name": "Cape Verde"
+ },
+ {
+  "keys": [
+   "CW",
+   "CUW",
+   "库拉索",
+   "庫拉索"
+  ],
+  "latitude": 12.16957,
+  "longitude": -68.99002,
+  "name": "Curaçao"
+ },
+ {
+  "keys": [
+   "CX",
+   "CXR",
+   "圣诞岛",
+   "聖誕島"
+  ],
+  "latitude": -10.447525,
+  "longitude": 105.690449,
+  "name": "Christmas Island"
+ },
+ {
+  "keys": [
+   "CY",
+   "CYP",
+   "塞浦路斯",
+   "塞普勒斯"
+  ],
+  "latitude": 35.126413,
+  "longitude": 33.429859,
+  "name": "Cyprus"
+ },
+ {
+  "keys": [
+   "CZ",
+   "CZE",
+   "捷克"
+  ],
+  "latitude": 49.817492,
+  "longitude": 15.472962,
+  "name": "Czech Republic"
+ },
+ {
+  "keys": [
+   "DE",
+   "DEU",
+   "德国",
+   "德國"
+  ],
+  "latitude": 51.165691,
+  "longitude": 10.451526,
+  "name": "Germany"
+ },
+ {
+  "keys": [
+   "DJ",
+   "DJI",
+   "吉布提",
+   "吉布地"
+  ],
+  "latitude": 11.825138,
+  "longitude": 42.590275,
+  "name": "Djibouti"
+ },
+ {
+  "keys": [
+   "DK",
+   "DNK",
+   "丹麦",
+   "丹麥"
+  ],
+  "latitude": 56.26392,
+  "longitude": 9.501785,
+  "name": "Denmark"
+ },
+ {
+  "keys": [
+   "DM",
+   "DMA",
+   "多米尼克"
+  ],
+  "latitude": 15.414999,
+  "longitude": -61.370976,
+  "name": "Dominica"
+ },
+ {
+  "keys": [
+   "DO",
+   "DOM",
+   "多米尼加",
+   "多明尼加"
+  ],
+  "latitude": 18.735693,
+  "longitude": -70.162651,
+  "name": "Dominican Republic"
+ },
+ {
+  "keys": [
+   "DZ",
+   "DZA",
+   "阿尔及利亚",
+   "阿爾及利亞"
+  ],
+  "latitude": 28.033886,
+  "longitude": 1.659626,
+  "name": "Algeria"
+ },
+ {
+  "keys": [
+   "EC",
+   "ECU",
+   "厄瓜多尔",
+   "厄瓜多",
+   "厄瓜多爾"
+  ],
+  "latitude": -1.831239,
+  "longitude": -78.183406,
+  "name": "Ecuador"
+ },
+ {
+  "keys": [
+   "EE",
+   "EST",
+   "爱沙尼亚",
+   "愛沙尼亞"
+  ],
+  "latitude": 58.595272,
+  "longitude": 25.013607,
+  "name": "Estonia"
+ },
+ {
+  "keys": [
+   "EG",
+   "EGY",
+   "埃及"
+  ],
+  "latitude": 26.820553,
+  "longitude": 30.802498,
+  "name": "Egypt"
+ },
+ {
+  "keys": [
+   "EH",
+   "ESH",
+   "西撒哈拉"
+  ],
+  "latitude": 24.215527,
+  "longitude": -12.885834,
+  "name": "Western Sahara"
+ },
+ {
+  "keys": [
+   "ER",
+   "ERI",
+   "厄立特里亚",
+   "厄立垂亞",
+   "厄立特里亞"
+  ],
+  "latitude": 15.179384,
+  "longitude": 39.782334,
+  "name": "Eritrea"
+ },
+ {
+  "keys": [
+   "ES",
+   "ESP",
+   "西班牙"
+  ],
+  "latitude": 40.463667,
+  "longitude": -3.74922,
+  "name": "Spain"
+ },
+ {
+  "keys": [
+   "ET",
+   "ETH",
+   "埃塞俄比亚",
+   "衣索比亞",
+   "埃塞俄比亞"
+  ],
+  "latitude": 9.145,
+  "longitude": 40.489673,
+  "name": "Ethiopia"
+ },
+ {
+  "keys": [
+   "FI",
+   "FIN",
+   "芬兰",
+   "芬蘭"
+  ],
+  "latitude": 61.92411,
+  "longitude": 25.748151,
+  "name": "Finland"
+ },
+ {
+  "keys": [
+   "FJ",
+   "FJI",
+   "斐济群岛",
+   "斐濟"
+  ],
+  "latitude": -16.578193,
+  "longitude": 179.414413,
+  "name": "Fiji"
+ },
+ {
+  "keys": [
+   "FK",
+   "FLK",
+   "马尔维纳斯群岛（福克兰）",
+   "福克蘭群島",
+   "福克蘭群島（馬爾維納斯）"
+  ],
+  "latitude": -51.796253,
+  "longitude": -59.523613,
+  "name": "Falkland Islands [Islas Malvinas]"
+ },
+ {
+  "keys": [
+   "FM",
+   "FSM",
+   "密克罗尼西亚联邦",
+   "密克羅尼西亞聯邦",
+   "密克羅尼西亞"
+  ],
+  "latitude": 7.425554,
+  "longitude": 150.550812,
+  "name": "Micronesia"
+ },
+ {
+  "keys": [
+   "FO",
+   "FRO",
+   "法罗群岛",
+   "法羅群島"
+  ],
+  "latitude": 61.892635,
+  "longitude": -6.911806,
+  "name": "Faroe Islands"
+ },
+ {
+  "keys": [
+   "FR",
+   "FRA",
+   "法国",
+   "法國"
+  ],
+  "latitude": 46.227638,
+  "longitude": 2.213749,
+  "name": "France"
+ },
+ {
+  "keys": [
+   "GA",
+   "GAB",
+   "加蓬",
+   "加彭"
+  ],
+  "latitude": -0.803689,
+  "longitude": 11.609444,
+  "name": "Gabon"
+ },
+ {
+  "keys": [
+   "GB",
+   "GBR",
+   "英国",
+   "英國"
+  ],
+  "latitude": 55.378051,
+  "longitude": -3.435973,
+  "name": "United Kingdom"
+ },
+ {
+  "keys": [
+   "GD",
+   "GRD",
+   "格林纳达",
+   "格瑞那達",
+   "格林納達"
+  ],
+  "latitude": 12.262776,
+  "longitude": -61.604171,
+  "name": "Grenada"
+ },
+ {
+  "keys": [
+   "GE",
+   "GEO",
+   "格鲁吉亚",
+   "喬治亞",
+   "格魯吉亞"
+  ],
+  "latitude": 42.315407,
+  "longitude": 43.356892,
+  "name": "Georgia"
+ },
+ {
+  "keys": [
+   "GF",
+   "GUF",
+   "法属圭亚那",
+   "法屬圭亞那"
+  ],
+  "latitude": 3.933889,
+  "longitude": -53.125782,
+  "name": "French Guiana"
+ },
+ {
+  "keys": [
+   "GG",
+   "GGY",
+   "根西岛",
+   "根息島",
+   "根西島"
+  ],
+  "latitude": 49.465691,
+  "longitude": -2.585278,
+  "name": "Guernsey"
+ },
+ {
+  "keys": [
+   "GH",
+   "GHA",
+   "加纳",
+   "迦納",
+   "加納"
+  ],
+  "latitude": 7.946527,
+  "longitude": -1.023194,
+  "name": "Ghana"
+ },
+ {
+  "keys": [
+   "GI",
+   "GIB",
+   "直布罗陀",
+   "直布羅陀"
+  ],
+  "latitude": 36.137741,
+  "longitude": -5.345374,
+  "name": "Gibraltar"
+ },
+ {
+  "keys": [
+   "GL",
+   "GRL",
+   "格陵兰",
+   "格陵蘭"
+  ],
+  "latitude": 71.706936,
+  "longitude": -42.604303,
+  "name": "Greenland"
+ },
+ {
+  "keys": [
+   "GM",
+   "GMB",
+   "冈比亚",
+   "甘比亞",
+   "岡比亞"
+  ],
+  "latitude": 13.443182,
+  "longitude": -15.310139,
+  "name": "Gambia"
+ },
+ {
+  "keys": [
+   "GN",
+   "GIN",
+   "几内亚",
+   "幾內亞"
+  ],
+  "latitude": 9.945587,
+  "longitude": -9.696645,
+  "name": "Guinea"
+ },
+ {
+  "keys": [
+   "GP",
+   "GLP",
+   "瓜德罗普",
+   "瓜德魯普島"
+  ],
+  "latitude": 16.995971,
+  "longitude": -62.067641,
+  "name": "Guadeloupe"
+ },
+ {
+  "keys": [
+   "GQ",
+   "GNQ",
+   "赤道几内亚",
+   "赤道幾內亞"
+  ],
+  "latitude": 1.650801,
+  "longitude": 10.267895,
+  "name": "Equatorial Guinea"
+ },
+ {
+  "keys": [
+   "GR",
+   "GRC",
+   "希腊",
+   "希臘"
+  ],
+  "latitude": 39.074208,
+  "longitude": 21.824312,
+  "name": "Greece"
+ },
+ {
+  "keys": [
+   "GS",
+   "SGS",
+   "南乔治亚岛和南桑威奇群岛",
+   "南喬治亞與南三明治群島",
+   "南喬治亞島與南桑威奇群島"
+  ],
+  "latitude": -54.429579,
+  "longitude": -36.587909,
+  "name": "South Georgia and the South Sandwich Islands"
+ },
+ {
+  "keys": [
+   "GT",
+   "GTM",
+   "危地马拉",
+   "瓜地馬拉",
+   "危地馬拉"
+  ],
+  "latitude": 15.783471,
+  "longitude": -90.230759,
+  "name": "Guatemala"
+ },
+ {
+  "keys": [
+   "GU",
+   "GUM",
+   "关岛",
+   "關島"
+  ],
+  "latitude": 13.444304,
+  "longitude": 144.793731,
+  "name": "Guam"
+ },
+ {
+  "keys": [
+   "GW",
+   "GNB",
+   "几内亚比绍",
+   "幾內亞比索",
+   "幾內亞比紹"
+  ],
+  "latitude": 11.803749,
+  "longitude": -15.180413,
+  "name": "Guinea-Bissau"
+ },
+ {
+  "keys": [
+   "GY",
+   "GUY",
+   "圭亚那",
+   "蓋亞那",
+   "圭亞那"
+  ],
+  "latitude": 4.860416,
+  "longitude": -58.93018,
+  "name": "Guyana"
+ },
+ {
+  "keys": [],
+  "latitude": 31.354676,
+  "longitude": 34.308825,
+  "name": "Gaza Strip"
+ },
+ {
+  "keys": [
+   "HK",
+   "HKG",
+   "香港"
+  ],
+  "latitude": 22.396428,
+  "longitude": 114.109497,
+  "name": "Hong Kong"
+ },
+ {
+  "keys": [
+   "HM",
+   "HMD",
+   "赫德岛和麦克唐纳群岛",
+   "赫德及麥當勞群島",
+   "赫德島和麥克唐納群島"
+  ],
+  "latitude": -53.08181,
+  "longitude": 73.504158,
+  "name": "Heard Island and McDonald Islands"
+ },
+ {
+  "keys": [
+   "HN",
+   "HND",
+   "洪都拉斯",
+   "宏都拉斯"
+  ],
+  "latitude": 15.199999,
+  "longitude": -86.241905,
+  "name": "Honduras"
+ },
+ {
+  "keys": [
+   "HR",
+   "HRV",
+   "克罗地亚",
+   "克羅地亞"
+  ],
+  "latitude": 45.1,
+  "longitude": 15.2,
+  "name": "Croatia"
+ },
+ {
+  "keys": [
+   "HT",
+   "HTI",
+   "海地"
+  ],
+  "latitude": 18.971187,
+  "longitude": -72.285215,
+  "name": "Haiti"
+ },
+ {
+  "keys": [
+   "HU",
+   "HUN",
+   "匈牙利"
+  ],
+  "latitude": 47.162494,
+  "longitude": 19.503304,
+  "name": "Hungary"
+ },
+ {
+  "keys": [
+   "ID",
+   "IDN",
+   "印尼"
+  ],
+  "latitude": -0.789275,
+  "longitude": 113.921327,
+  "name": "Indonesia"
+ },
+ {
+  "keys": [
+   "IE",
+   "IRL",
+   "爱尔兰",
+   "愛爾蘭"
+  ],
+  "latitude": 53.41291,
+  "longitude": -8.24389,
+  "name": "Ireland"
+ },
+ {
+  "keys": [
+   "IL",
+   "ISR",
+   "以色列"
+  ],
+  "latitude": 31.046051,
+  "longitude": 34.851612,
+  "name": "Israel"
+ },
+ {
+  "keys": [
+   "IM",
+   "IMN",
+   "马恩岛",
+   "曼島",
+   "萌島"
+  ],
+  "latitude": 54.236107,
+  "longitude": -4.548056,
+  "name": "Isle of Man"
+ },
+ {
+  "keys": [
+   "IN",
+   "IND",
+   "印度"
+  ],
+  "latitude": 20.593684,
+  "longitude": 78.96288,
+  "name": "India"
+ },
+ {
+  "keys": [
+   "IO",
+   "IOT",
+   "英属印度洋领地",
+   "英屬印度洋地區"
+  ],
+  "latitude": -6.343194,
+  "longitude": 71.876519,
+  "name": "British Indian Ocean Territory"
+ },
+ {
+  "keys": [
+   "IQ",
+   "IRQ",
+   "伊拉克"
+  ],
+  "latitude": 33.223191,
+  "longitude": 43.679291,
+  "name": "Iraq"
+ },
+ {
+  "keys": [
+   "IR",
+   "IRN",
+   "伊朗"
+  ],
+  "latitude": 32.427908,
+  "longitude": 53.688046,
+  "name": "Iran"
+ },
+ {
+  "keys": [
+   "IS",
+   "ISL",
+   "冰岛",
+   "冰島"
+  ],
+  "latitude": 64.963051,
+  "longitude": -19.020835,
+  "name": "Iceland"
+ },
+ {
+  "keys": [
+   "IT",
+   "ITA",
+   "意大利",
+   "義大利"
+  ],
+  "latitude": 41.87194,
+  "longitude": 12.56738,
+  "name": "Italy"
+ },
+ {
+  "keys": [
+   "JE",
+   "JEY",
+   "泽西岛",
+   "澤西島",
+   "澤西"
+  ],
+  "latitude": 49.214439,
+  "longitude": -2.13125,
+  "name": "Jersey"
+ },
+ {
+  "keys": [
+   "JM",
+   "JAM",
+   "牙买加",
+   "牙買加"
+  ],
+  "latitude": 18.109581,
+  "longitude": -77.297508,
+  "name": "Jamaica"
+ },
+ {
+  "keys": [
+   "JO",
+   "JOR",
+   "约旦",
+   "約旦"
+  ],
+  "latitude": 30.585164,
+  "longitude": 36.238414,
+  "name": "Jordan"
+ },
+ {
+  "keys": [
+   "JP",
+   "JPN",
+   "日本"
+  ],
+  "latitude": 36.204824,
+  "longitude": 138.252924,
+  "name": "Japan"
+ },
+ {
+  "keys": [
+   "KE",
+   "KEN",
+   "肯尼亚",
+   "肯亞",
+   "肯尼亞"
+  ],
+  "latitude": -0.023559,
+  "longitude": 37.906193,
+  "name": "Kenya"
+ },
+ {
+  "keys": [
+   "KG",
+   "KGZ",
+   "吉尔吉斯斯坦",
+   "吉爾吉斯"
+  ],
+  "latitude": 41.20438,
+  "longitude": 74.766098,
+  "name": "Kyrgyzstan"
+ },
+ {
+  "keys": [
+   "KH",
+   "KHM",
+   "柬埔寨"
+  ],
+  "latitude": 12.565679,
+  "longitude": 104.990963,
+  "name": "Cambodia"
+ },
+ {
+  "keys": [
+   "KI",
+   "KIR",
+   "基里巴斯",
+   "吉里巴斯"
+  ],
+  "latitude": -3.370417,
+  "longitude": -168.734039,
+  "name": "Kiribati"
+ },
+ {
+  "keys": [
+   "KM",
+   "COM",
+   "科摩罗",
+   "葛摩",
+   "科摩羅"
+  ],
+  "latitude": -11.875001,
+  "longitude": 43.872219,
+  "name": "Comoros"
+ },
+ {
+  "keys": [
+   "KN",
+   "KNA",
+   "圣基茨和尼维斯",
+   "聖克里斯多福及尼維斯",
+   "聖基茨和尼維斯"
+  ],
+  "latitude": 17.357822,
+  "longitude": -62.782998,
+  "name": "Saint Kitts and Nevis"
+ },
+ {
+  "keys": [
+   "KP",
+   "PRK",
+   "朝鲜",
+   "北朝鲜",
+   "北韓"
+  ],
+  "latitude": 40.339852,
+  "longitude": 127.510093,
+  "name": "North Korea"
+ },
+ {
+  "keys": [
+   "KR",
+   "KOR",
+   "韩国",
+   "南朝鲜",
+   "韓國",
+   "南韓"
+  ],
+  "latitude": 37,
+  "longitude": 127.5,
+  "name": "South Korea"
+ },
+ {
+  "keys": [
+   "KW",
+   "KWT",
+   "科威特"
+  ],
+  "latitude": 29.31166,
+  "longitude": 47.481766,
+  "name": "Kuwait"
+ },
+ {
+  "keys": [
+   "KY",
+   "CYM",
+   "开曼群岛",
+   "開曼群島"
+  ],
+  "latitude": 19.513469,
+  "longitude": -80.566956,
+  "name": "Cayman Islands"
+ },
+ {
+  "keys": [
+   "KZ",
+   "KAZ",
+   "哈萨克斯坦",
+   "哈薩克"
+  ],
+  "latitude": 48.019573,
+  "longitude": 66.923684,
+  "name": "Kazakhstan"
+ },
+ {
+  "keys": [
+   "LA",
+   "LAO",
+   "老挝",
+   "寮國"
+  ],
+  "latitude": 19.85627,
+  "longitude": 102.495496,
+  "name": "Laos"
+ },
+ {
+  "keys": [
+   "LB",
+   "LBN",
+   "黎巴嫩"
+  ],
+  "latitude": 33.854721,
+  "longitude": 35.862285,
+  "name": "Lebanon"
+ },
+ {
+  "keys": [
+   "LC",
+   "LCA",
+   "圣卢西亚",
+   "聖露西亞",
+   "聖盧西亞"
+  ],
+  "latitude": 13.909444,
+  "longitude": -60.978893,
+  "name": "Saint Lucia"
+ },
+ {
+  "keys": [
+   "LI",
+   "LIE",
+   "列支敦士登",
+   "列支敦斯登"
+  ],
+  "latitude": 47.166,
+  "longitude": 9.555373,
+  "name": "Liechtenstein"
+ },
+ {
+  "keys": [
+   "LK",
+   "LKA",
+   "斯里兰卡",
+   "斯里蘭卡"
+  ],
+  "latitude": 7.873054,
+  "longitude": 80.771797,
+  "name": "Sri Lanka"
+ },
+ {
+  "keys": [
+   "LR",
+   "LBR",
+   "利比里亚",
+   "賴比瑞亞",
+   "利比里亞"
+  ],
+  "latitude": 6.428055,
+  "longitude": -9.429499,
+  "name": "Liberia"
+ },
+ {
+  "keys": [
+   "LS",
+   "LSO",
+   "莱索托",
+   "賴索托",
+   "萊索托"
+  ],
+  "latitude": -29.609988,
+  "longitude": 28.233608,
+  "name": "Lesotho"
+ },
+ {
+  "keys": [
+   "LT",
+   "LTU",
+   "立陶宛"
+  ],
+  "latitude": 55.169438,
+  "longitude": 23.881275,
+  "name": "Lithuania"
+ },
+ {
+  "keys": [
+   "LU",
+   "LUX",
+   "卢森堡",
+   "盧森堡"
+  ],
+  "latitude": 49.815273,
+  "longitude": 6.129583,
+  "name": "Luxembourg"
+ },
+ {
+  "keys": [
+   "LV",
+   "LVA",
+   "拉脱维亚",
+   "拉脫維亞"
+  ],
+  "latitude": 56.879635,
+  "longitude": 24.603189,
+  "name": "Latvia"
+ },
+ {
+  "keys": [
+   "LY",
+   "LBY",
+   "利比亚",
+   "利比亞"
+  ],
+  "latitude": 25,
+  "longitude": 17,
+  "name": "Libya"
+ },
+ {
+  "keys": [
+   "MA",
+   "MAR",
+   "摩洛哥"
+  ],
+  "latitude": 31.791702,
+  "longitude": -7.09262,
+  "name": "Morocco"
+ },
+ {
+  "keys": [
+   "MC",
+   "MCO",
+   "摩纳哥",
+   "摩納哥"
+  ],
+  "latitude": 43.750298,
+  "longitude": 7.412841,
+  "name": "Monaco"
+ },
+ {
+  "keys": [
+   "MD",
+   "MDA",
+   "摩尔多瓦",
+   "摩爾多瓦"
+  ],
+  "latitude": 47.411631,
+  "longitude": 28.369885,
+  "name": "Moldova"
+ },
+ {
+  "keys": [
+   "ME",
+   "MNE",
+   "黑山",
+   "蒙特內哥羅"
+  ],
+  "latitude": 42.708678,
+  "longitude": 19.37439,
+  "name": "Montenegro"
+ },
+ {
+  "keys": [
+   "MF",
+   "MAF",
+   "法属圣马丁",
+   "法屬聖馬丁"
+  ],
+  "latitude": 18.08255,
+  "longitude": -63.052251,
+  "name": "Saint Martin"
+ },
+ {
+  "keys": [
+   "MG",
+   "MDG",
+   "马达加斯加",
+   "馬達加斯加"
+  ],
+  "latitude": -18.766947,
+  "longitude": 46.869107,
+  "name": "Madagascar"
+ },
+ {
+  "keys": [
+   "MH",
+   "MHL",
+   "马绍尔群岛",
+   "馬紹爾群島"
+  ],
+  "latitude": 7.131474,
+  "longitude": 171.184478,
+  "name": "Marshall Islands"
+ },
+ {
+  "keys": [
+   "MK",
+   "MKD",
+   "马其顿",
+   "馬其頓"
+  ],
+  "latitude": 41.608635,
+  "longitude": 21.745275,
+  "name": "Macedonia [FYROM]"
+ },
+ {
+  "keys": [
+   "ML",
+   "MLI",
+   "马里",
+   "馬利",
+   "馬里"
+  ],
+  "latitude": 17.570692,
+  "longitude": -3.996166,
+  "name": "Mali"
+ },
+ {
+  "keys": [
+   "MM",
+   "MMR",
+   "缅甸",
+   "緬甸"
+  ],
+  "latitude": 21.913965,
+  "longitude": 95.956223,
+  "name": "Myanmar [Burma]"
+ },
+ {
+  "keys": [
+   "MN",
+   "MNG",
+   "蒙古国",
+   "蒙古",
+   "蒙古國"
+  ],
+  "latitude": 46.862496,
+  "longitude": 103.846656,
+  "name": "Mongolia"
+ },
+ {
+  "keys": [
+   "MO",
+   "MAC",
+   "澳门",
+   "澳門"
+  ],
+  "latitude": 22.1667,
+  "longitude": 113.55,
+  "name": "Macao"
+ },
+ {
+  "keys": [
+   "MP",
+   "MNP",
+   "北马里亚纳群岛",
+   "北馬里亞納群島"
+  ],
+  "latitude": 17.33083,
+  "longitude": 145.38469,
+  "name": "Northern Mariana Islands"
+ },
+ {
+  "keys": [
+   "MQ",
+   "MTQ",
+   "马提尼克",
+   "法屬馬丁尼克",
+   "馬提尼克"
+  ],
+  "latitude": 14.641528,
+  "longitude": -61.024174,
+  "name": "Martinique"
+ },
+ {
+  "keys": [
+   "MR",
+   "MRT",
+   "毛里塔尼亚",
+   "茅利塔尼亞",
+   "毛里塔尼亞"
+  ],
+  "latitude": 21.00789,
+  "longitude": -10.940835,
+  "name": "Mauritania"
+ },
+ {
+  "keys": [
+   "MS",
+   "MSR",
+   "蒙塞拉特岛",
+   "蒙塞拉特島"
+  ],
+  "latitude": 16.742498,
+  "longitude": -62.187366,
+  "name": "Montserrat"
+ },
+ {
+  "keys": [
+   "MT",
+   "MLT",
+   "马耳他",
+   "馬耳他",
+   "馬爾他"
+  ],
+  "latitude": 35.937496,
+  "longitude": 14.375416,
+  "name": "Malta"
+ },
+ {
+  "keys": [
+   "MU",
+   "MUS",
+   "毛里求斯",
+   "模里西斯"
+  ],
+  "latitude": -20.348404,
+  "longitude": 57.552152,
+  "name": "Mauritius"
+ },
+ {
+  "keys": [
+   "MV",
+   "MDV",
+   "马尔代夫",
+   "馬爾地夫",
+   "馬爾代夫"
+  ],
+  "latitude": 3.202778,
+  "longitude": 73.22068,
+  "name": "Maldives"
+ },
+ {
+  "keys": [
+   "MW",
+   "MWI",
+   "马拉维",
+   "馬拉威",
+   "馬拉維"
+  ],
+  "latitude": -13.254308,
+  "longitude": 34.301525,
+  "name": "Malawi"
+ },
+ {
+  "keys": [
+   "MX",
+   "MEX",
+   "墨西哥"
+  ],
+  "latitude": 23.634501,
+  "longitude": -102.552784,
+  "name": "Mexico"
+ },
+ {
+  "keys": [
+   "MY",
+   "MYS",
+   "马来西亚",
+   "馬來西亞"
+  ],
+  "latitude": 4.210484,
+  "longitude": 101.975766,
+  "name": "Malaysia"
+ },
+ {
+  "keys": [
+   "MZ",
+   "MOZ",
+   "莫桑比克",
+   "莫三比克"
+  ],
+  "latitude": -18.665695,
+  "longitude": 35.529562,
+  "name": "Mozambique"
+ },
+ {
+  "keys": [
+   "NA",
+   "NAM",
+   "纳米比亚",
+   "奈米比亞",
+   "納米比亞"
+  ],
+  "latitude": -22.95764,
+  "longitude": 18.49041,
+  "name": "Namibia"
+ },
+ {
+  "keys": [
+   "NC",
+   "NCL",
+   "新喀里多尼亚",
+   "新喀里多尼亞島",
+   "新喀里多尼亞"
+  ],
+  "latitude": -20.904305,
+  "longitude": 165.618042,
+  "name": "New Caledonia"
+ },
+ {
+  "keys": [
+   "NE",
+   "NER",
+   "尼日尔",
+   "尼日",
+   "尼日爾"
+  ],
+  "latitude": 17.607789,
+  "longitude": 8.081666,
+  "name": "Niger"
+ },
+ {
+  "keys": [
+   "NF",
+   "NFK",
+   "诺福克岛",
+   "諾福克島"
+  ],
+  "latitude": -29.040835,
+  "longitude": 167.954712,
+  "name": "Norfolk Island"
+ },
+ {
+  "keys": [
+   "NG",
+   "NGA",
+   "尼日利亚",
+   "奈及利亞",
+   "尼日利亞"
+  ],
+  "latitude": 9.081999,
+  "longitude": 8.675277,
+  "name": "Nigeria"
+ },
+ {
+  "keys": [
+   "NI",
+   "NIC",
+   "尼加拉瓜"
+  ],
+  "latitude": 12.865416,
+  "longitude": -85.207229,
+  "name": "Nicaragua"
+ },
+ {
+  "keys": [
+   "NL",
+   "NLD",
+   "荷兰",
+   "荷蘭"
+  ],
+  "latitude": 52.132633,
+  "longitude": 5.291266,
+  "name": "Netherlands"
+ },
+ {
+  "keys": [
+   "NO",
+   "NOR",
+   "挪威"
+  ],
+  "latitude": 60.472024,
+  "longitude": 8.468946,
+  "name": "Norway"
+ },
+ {
+  "keys": [
+   "NP",
+   "NPL",
+   "尼泊尔",
+   "尼泊爾"
+  ],
+  "latitude": 28.394857,
+  "longitude": 84.124008,
+  "name": "Nepal"
+ },
+ {
+  "keys": [
+   "NR",
+   "NRU",
+   "瑙鲁",
+   "諾魯",
+   "瑙魯"
+  ],
+  "latitude": -0.522778,
+  "longitude": 166.931503,
+  "name": "Nauru"
+ },
+ {
+  "keys": [
+   "NU",
+   "NIU",
+   "纽埃",
+   "紐埃"
+  ],
+  "latitude": -19.054445,
+  "longitude": -169.867233,
+  "name": "Niue"
+ },
+ {
+  "keys": [
+   "NZ",
+   "NZL",
+   "新西兰",
+   "紐西蘭",
+   "新西蘭"
+  ],
+  "latitude": -40.900557,
+  "longitude": 174.885971,
+  "name": "New Zealand"
+ },
+ {
+  "keys": [
+   "OM",
+   "OMN",
+   "阿曼"
+  ],
+  "latitude": 21.512583,
+  "longitude": 55.923255,
+  "name": "Oman"
+ },
+ {
+  "keys": [
+   "PA",
+   "PAN",
+   "巴拿马",
+   "巴拿馬"
+  ],
+  "latitude": 8.537981,
+  "longitude": -80.782127,
+  "name": "Panama"
+ },
+ {
+  "keys": [
+   "PE",
+   "PER",
+   "秘鲁",
+   "秘魯"
+  ],
+  "latitude": -9.189967,
+  "longitude": -75.015152,
+  "name": "Peru"
+ },
+ {
+  "keys": [
+   "PF",
+   "PYF",
+   "法属波利尼西亚",
+   "法屬玻里尼西亞",
+   "法屬波利尼西亞"
+  ],
+  "latitude": -17.679742,
+  "longitude": -149.406843,
+  "name": "French Polynesia"
+ },
+ {
+  "keys": [
+   "PG",
+   "PNG",
+   "巴布亚新几内亚",
+   "巴布亞新幾內亞"
+  ],
+  "latitude": -6.314993,
+  "longitude": 143.95555,
+  "name": "Papua New Guinea"
+ },
+ {
+  "keys": [
+   "PH",
+   "PHL",
+   "菲律宾",
+   "菲律賓"
+  ],
+  "latitude": 12.879721,
+  "longitude": 121.774017,
+  "name": "Philippines"
+ },
+ {
+  "keys": [
+   "PK",
+   "PAK",
+   "巴基斯坦"
+  ],
+  "latitude": 30.375321,
+  "longitude": 69.345116,
+  "name": "Pakistan"
+ },
+ {
+  "keys": [
+   "PL",
+   "POL",
+   "波兰",
+   "波蘭"
+  ],
+  "latitude": 51.919438,
+  "longitude": 19.145136,
+  "name": "Poland"
+ },
+ {
+  "keys": [
+   "PM",
+   "SPM",
+   "圣皮埃尔和密克隆",
+   "聖皮耶與密克隆群島",
+   "聖皮埃爾島和密克隆島"
+  ],
+  "latitude": 46.941936,
+  "longitude": -56.27111,
+  "name": "Saint Pierre and Miquelon"
+ },
+ {
+  "keys": [
+   "PN",
+   "PCN",
+   "皮特凯恩群岛",
+   "皮特康島",
+   "皮特凱恩群島"
+  ],
+  "latitude": -24.703615,
+  "longitude": -127.439308,
+  "name": "Pitcairn Islands"
+ },
+ {
+  "keys": [
+   "PR",
+   "PRI",
+   "波多黎各"
+  ],
+  "latitude": 18.220833,
+  "longitude": -66.590149,
+  "name": "Puerto Rico"
+ },
+ {
+  "keys": [
+   "PS",
+   "PSE",
+   "巴勒斯坦"
+  ],
+  "latitude": 31.952162,
+  "longitude": 35.233154,
+  "name": "Palestinian Territories"
+ },
+ {
+  "keys": [
+   "PT",
+   "PRT",
+   "葡萄牙"
+  ],
+  "latitude": 39.399872,
+  "longitude": -8.224454,
+  "name": "Portugal"
+ },
+ {
+  "keys": [
+   "PW",
+   "PLW",
+   "帕劳",
+   "帛琉",
+   "帕勞"
+  ],
+  "latitude": 7.51498,
+  "longitude": 134.58252,
+  "name": "Palau"
+ },
+ {
+  "keys": [
+   "PY",
+   "PRY",
+   "巴拉圭"
+  ],
+  "latitude": -23.442503,
+  "longitude": -58.443832,
+  "name": "Paraguay"
+ },
+ {
+  "keys": [
+   "QA",
+   "QAT",
+   "卡塔尔",
+   "卡達",
+   "卡塔爾"
+  ],
+  "latitude": 25.354826,
+  "longitude": 51.183884,
+  "name": "Qatar"
+ },
+ {
+  "keys": [
+   "RE",
+   "REU",
+   "留尼汪",
+   "留尼旺"
+  ],
+  "latitude": -21.115141,
+  "longitude": 55.536384,
+  "name": "Réunion"
+ },
+ {
+  "keys": [
+   "RO",
+   "ROU",
+   "罗马尼亚",
+   "羅馬尼亞"
+  ],
+  "latitude": 45.943161,
+  "longitude": 24.96676,
+  "name": "Romania"
+ },
+ {
+  "keys": [
+   "RS",
+   "SRB",
+   "塞尔维亚",
+   "塞爾維亞"
+  ],
+  "latitude": 44.016521,
+  "longitude": 21.005859,
+  "name": "Serbia"
+ },
+ {
+  "keys": [
+   "RU",
+   "RUS",
+   "俄罗斯",
+   "俄羅斯"
+  ],
+  "latitude": 61.52401,
+  "longitude": 105.318756,
+  "name": "Russia"
+ },
+ {
+  "keys": [
+   "RW",
+   "RWA",
+   "卢旺达",
+   "盧安達",
+   "盧旺達"
+  ],
+  "latitude": -1.940278,
+  "longitude": 29.873888,
+  "name": "Rwanda"
+ },
+ {
+  "keys": [
+   "SA",
+   "SAU",
+   "沙特阿拉伯",
+   "沙烏地阿拉伯"
+  ],
+  "latitude": 23.885942,
+  "longitude": 45.079162,
+  "name": "Saudi Arabia"
+ },
+ {
+  "keys": [
+   "SB",
+   "SLB",
+   "所罗门群岛",
+   "所羅門群島"
+  ],
+  "latitude": -9.64571,
+  "longitude": 160.156194,
+  "name": "Solomon Islands"
+ },
+ {
+  "keys": [
+   "SC",
+   "SYC",
+   "塞舌尔",
+   "塞席爾",
+   "塞舌爾"
+  ],
+  "latitude": -4.679574,
+  "longitude": 55.491977,
+  "name": "Seychelles"
+ },
+ {
+  "keys": [
+   "SD",
+   "SDN",
+   "苏丹",
+   "蘇丹"
+  ],
+  "latitude": 12.862807,
+  "longitude": 30.217636,
+  "name": "Sudan"
+ },
+ {
+  "keys": [
+   "SE",
+   "SWE",
+   "瑞典"
+  ],
+  "latitude": 60.128161,
+  "longitude": 18.643501,
+  "name": "Sweden"
+ },
+ {
+  "keys": [
+   "SG",
+   "SGP",
+   "新加坡",
+   "星加坡"
+  ],
+  "latitude": 1.352083,
+  "longitude": 103.819836,
+  "name": "Singapore"
+ },
+ {
+  "keys": [
+   "SH",
+   "SHN",
+   "圣赫勒拿",
+   "聖赫勒拿島",
+   "聖赫勒拿"
+  ],
+  "latitude": -24.143474,
+  "longitude": -10.030696,
+  "name": "Saint Helena"
+ },
+ {
+  "keys": [
+   "SI",
+   "SVN",
+   "斯洛文尼亚",
+   "斯洛維尼亞",
+   "斯洛文尼亞"
+  ],
+  "latitude": 46.151241,
+  "longitude": 14.995463,
+  "name": "Slovenia"
+ },
+ {
+  "keys": [
+   "SJ",
+   "SJM",
+   "斯瓦尔巴群岛和扬马延岛",
+   "斯瓦巴及尖棉島",
+   "斯瓦爾巴特群島"
+  ],
+  "latitude": 77.553604,
+  "longitude": 23.670272,
+  "name": "Svalbard and Jan Mayen"
+ },
+ {
+  "keys": [
+   "SK",
+   "SVK",
+   "斯洛伐克"
+  ],
+  "latitude": 48.669026,
+  "longitude": 19.699024,
+  "name": "Slovakia"
+ },
+ {
+  "keys": [
+   "SL",
+   "SLE",
+   "塞拉利昂",
+   "獅子山"
+  ],
+  "latitude": 8.460555,
+  "longitude": -11.779889,
+  "name": "Sierra Leone"
+ },
+ {
+  "keys": [
+   "SM",
+   "SMR",
+   "圣马力诺",
+   "聖馬利諾",
+   "聖馬力諾"
+  ],
+  "latitude": 43.94236,
+  "longitude": 12.457777,
+  "name": "San Marino"
+ },
+ {
+  "keys": [
+   "SN",
+   "SEN",
+   "塞内加尔",
+   "塞內加爾"
+  ],
+  "latitude": 14.497401,
+  "longitude": -14.452362,
+  "name": "Senegal"
+ },
+ {
+  "keys": [
+   "SO",
+   "SOM",
+   "索马里",
+   "索馬利亞",
+   "索馬里"
+  ],
+  "latitude": 5.152149,
+  "longitude": 46.199616,
+  "name": "Somalia"
+ },
+ {
+  "keys": [
+   "SR",
+   "SUR",
+   "苏里南",
+   "蘇利南",
+   "蘇里南"
+  ],
+  "latitude": 3.919305,
+  "longitude": -56.027783,
+  "name": "Suriname"
+ },
+ {
+  "keys": [
+   "ST",
+   "STP",
+   "圣多美和普林西比",
+   "聖多美普林西比",
+   "聖多美及普林西比"
+  ],
+  "latitude": 0.18636,
+  "longitude": 6.613081,
+  "name": "São Tomé and Príncipe"
+ },
+ {
+  "keys": [
+   "SV",
+   "SLV",
+   "萨尔瓦多",
+   "薩爾瓦多"
+  ],
+  "latitude": 13.794185,
+  "longitude": -88.89653,
+  "name": "El Salvador"
+ },
+ {
+  "keys": [
+   "SX",
+   "SXM",
+   "荷属圣马丁",
+   "荷屬聖馬丁"
+  ],
+  "latitude": 18.030827,
+  "longitude": -63.073633,
+  "name": "Sint Maarten"
+ },
+ {
+  "keys": [
+   "SY",
+   "SYR",
+   "叙利亚",
+   "敘利亞"
+  ],
+  "latitude": 34.802075,
+  "longitude": 38.996815,
+  "name": "Syria"
+ },
+ {
+  "keys": [
+   "SZ",
+   "SWZ",
+   "斯威士兰",
+   "史瓦濟蘭",
+   "斯威士蘭"
+  ],
+  "latitude": -26.522503,
+  "longitude": 31.465866,
+  "name": "Swaziland"
+ },
+ {
+  "keys": [
+   "TC",
+   "TCA",
+   "特克斯和凯科斯群岛",
+   "土克斯及開科斯群島",
+   "特克斯和凱科斯群島"
+  ],
+  "latitude": 21.694025,
+  "longitude": -71.797928,
+  "name": "Turks and Caicos Islands"
+ },
+ {
+  "keys": [
+   "TD",
+   "TCD",
+   "乍得",
+   "查德"
+  ],
+  "latitude": 15.454166,
+  "longitude": 18.732207,
+  "name": "Chad"
+ },
+ {
+  "keys": [
+   "TF",
+   "ATF",
+   "法属南部领地",
+   "法屬南部屬地",
+   "法屬南部地區"
+  ],
+  "latitude": -49.280366,
+  "longitude": 69.348557,
+  "name": "French Southern Territories"
+ },
+ {
+  "keys": [
+   "TG",
+   "TGO",
+   "多哥"
+  ],
+  "latitude": 8.619543,
+  "longitude": 0.824782,
+  "name": "Togo"
+ },
+ {
+  "keys": [
+   "TH",
+   "THA",
+   "泰国",
+   "泰國"
+  ],
+  "latitude": 15.870032,
+  "longitude": 100.992541,
+  "name": "Thailand"
+ },
+ {
+  "keys": [
+   "TJ",
+   "TJK",
+   "塔吉克斯坦",
+   "塔吉克"
+  ],
+  "latitude": 38.861034,
+  "longitude": 71.276093,
+  "name": "Tajikistan"
+ },
+ {
+  "keys": [
+   "TK",
+   "TKL",
+   "托克劳",
+   "托克勞群島"
+  ],
+  "latitude": -8.967363,
+  "longitude": -171.855881,
+  "name": "Tokelau"
+ },
+ {
+  "keys": [
+   "TL",
+   "TLS",
+   "东帝汶",
+   "東帝汶"
+  ],
+  "latitude": -8.874217,
+  "longitude": 125.727539,
+  "name": "Timor-Leste"
+ },
+ {
+  "keys": [
+   "TM",
+   "TKM",
+   "土库曼斯坦",
+   "土庫曼"
+  ],
+  "latitude": 38.969719,
+  "longitude": 59.556278,
+  "name": "Turkmenistan"
+ },
+ {
+  "keys": [
+   "TN",
+   "TUN",
+   "突尼斯",
+   "突尼西亞"
+  ],
+  "latitude": 33.886917,
+  "longitude": 9.537499,
+  "name": "Tunisia"
+ },
+ {
+  "keys": [
+   "TO",
+   "TON",
+   "汤加",
+   "東加",
+   "湯加"
+  ],
+  "latitude": -21.178986,
+  "longitude": -175.198242,
+  "name": "Tonga"
+ },
+ {
+  "keys": [
+   "TR",
+   "TUR",
+   "土耳其"
+  ],
+  "latitude": 38.963745,
+  "longitude": 35.243322,
+  "name": "Turkey"
+ },
+ {
+  "keys": [
+   "TT",
+   "TTO",
+   "特立尼达和多巴哥",
+   "千里達及托巴哥",
+   "千里達和多巴哥"
+  ],
+  "latitude": 10.691803,
+  "longitude": -61.222503,
+  "name": "Trinidad and Tobago"
+ },
+ {
+  "keys": [
+   "TV",
+   "TUV",
+   "图瓦卢",
+   "吐瓦鲁",
+   "圖瓦盧"
+  ],
+  "latitude": -7.109535,
+  "longitude": 177.64933,
+  "name": "Tuvalu"
+ },
+ {
+  "keys": [
+   "TW",
+   "TWN",
+   "台湾",
+   "台灣",
+   "臺灣",
+   "中華民國"
+  ],
+  "latitude": 23.69781,
+  "longitude": 120.960515,
+  "name": "Taiwan"
+ },
+ {
+  "keys": [
+   "TZ",
+   "TZA",
+   "坦桑尼亚",
+   "坦尚尼亞",
+   "坦桑尼亞"
+  ],
+  "latitude": -6.369028,
+  "longitude": 34.888822,
+  "name": "Tanzania"
+ },
+ {
+  "keys": [
+   "UA",
+   "UKR",
+   "乌克兰",
+   "烏克蘭"
+  ],
+  "latitude": 48.379433,
+  "longitude": 31.16558,
+  "name": "Ukraine"
+ },
+ {
+  "keys": [
+   "UG",
+   "UGA",
+   "乌干达",
+   "烏干達"
+  ],
+  "latitude": 1.373333,
+  "longitude": 32.290275,
+  "name": "Uganda"
+ },
+ {
+  "keys": [
+   "UM",
+   "UMI",
+   "美国本土外小岛屿",
+   "美國邊疆小島",
+   "美國海外小島"
+  ],
+  "latitude": 0,
+  "longitude": 0,
+  "name": "U.S. Minor Outlying Islands"
+ },
+ {
+  "keys": [
+   "US",
+   "USA",
+   "美国",
+   "美國"
+  ],
+  "latitude": 37.09024,
+  "longitude": -95.712891,
+  "name": "United States"
+ },
+ {
+  "keys": [
+   "UY",
+   "URY",
+   "乌拉圭",
+   "烏拉圭"
+  ],
+  "latitude": -32.522779,
+  "longitude": -55.765835,
+  "name": "Uruguay"
+ },
+ {
+  "keys": [
+   "UZ",
+   "UZB",
+   "乌兹别克斯坦",
+   "烏茲別克"
+  ],
+  "latitude": 41.377491,
+  "longitude": 64.585262,
+  "name": "Uzbekistan"
+ },
+ {
+  "keys": [
+   "VA",
+   "VAT",
+   "梵蒂冈",
+   "梵蒂岡"
+  ],
+  "latitude": 41.902916,
+  "longitude": 12.453389,
+  "name": "Vatican City"
+ },
+ {
+  "keys": [
+   "VC",
+   "VCT",
+   "圣文森特和格林纳丁斯",
+   "聖文森及格瑞那丁",
+   "聖文森特和格林納丁斯"
+  ],
+  "latitude": 12.984305,
+  "longitude": -61.287228,
+  "name": "Saint Vincent and the Grenadines"
+ },
+ {
+  "keys": [
+   "VE",
+   "VEN",
+   "委内瑞拉",
+   "委內瑞拉"
+  ],
+  "latitude": 6.42375,
+  "longitude": -66.58973,
+  "name": "Venezuela"
+ },
+ {
+  "keys": [
+   "VG",
+   "VGB",
+   "英属维尔京群岛",
+   "英屬維爾京群島",
+   "英屬處女群島"
+  ],
+  "latitude": 18.420695,
+  "longitude": -64.639968,
+  "name": "British Virgin Islands"
+ },
+ {
+  "keys": [
+   "VI",
+   "VIR",
+   "美属维尔京群岛",
+   "美屬維爾京群島",
+   "美屬處女群島"
+  ],
+  "latitude": 18.335765,
+  "longitude": -64.896335,
+  "name": "U.S. Virgin Islands"
+ },
+ {
+  "keys": [
+   "VN",
+   "VNM",
+   "越南"
+  ],
+  "latitude": 14.058324,
+  "longitude": 108.277199,
+  "name": "Vietnam"
+ },
+ {
+  "keys": [
+   "VU",
+   "VUT",
+   "瓦努阿图",
+   "萬那杜",
+   "瓦努阿圖"
+  ],
+  "latitude": -15.376706,
+  "longitude": 166.959158,
+  "name": "Vanuatu"
+ },
+ {
+  "keys": [
+   "WF",
+   "WLF",
+   "瓦利斯和富图纳",
+   "沃里斯與伏塔那島",
+   "瓦利斯群島和富圖納群島"
+  ],
+  "latitude": -13.768752,
+  "longitude": -177.156097,
+  "name": "Wallis and Futuna"
+ },
+ {
+  "keys": [
+   "WS",
+   "WSM",
+   "萨摩亚",
+   "薩摩亞"
+  ],
+  "latitude": -13.759029,
+  "longitude": -172.104629,
+  "name": "Samoa"
+ },
+ {
+  "keys": [],
+  "latitude": 42.602636,
+  "longitude": 20.902977,
+  "name": "Kosovo"
+ },
+ {
+  "keys": [
+   "YE",
+   "YEM",
+   "也门",
+   "葉門",
+   "也門"
+  ],
+  "latitude": 15.552727,
+  "longitude": 48.516388,
+  "name": "Yemen"
+ },
+ {
+  "keys": [
+   "YT",
+   "MYT",
+   "马约特",
+   "美亞特",
+   "馬約特"
+  ],
+  "latitude": -12.8275,
+  "longitude": 45.166244,
+  "name": "Mayotte"
+ },
+ {
+  "keys": [
+   "ZA",
+   "ZAF",
+   "南非"
+  ],
+  "latitude": -30.559482,
+  "longitude": 22.937506,
+  "name": "South Africa"
+ },
+ {
+  "keys": [
+   "ZM",
+   "ZMB",
+   "赞比亚",
+   "尚比亞",
+   "贊比亞"
+  ],
+  "latitude": -13.133897,
+  "longitude": 27.849332,
+  "name": "Zambia"
+ },
+ {
+  "keys": [
+   "ZW",
+   "ZWE",
+   "津巴布韦",
+   "辛巴威",
+   "津巴布韋"
+  ],
+  "latitude": -19.015438,
+  "longitude": 29.154857,
+  "name": "Zimbabwe"
+ }
+]
